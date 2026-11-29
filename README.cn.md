@@ -38,7 +38,7 @@ x install macmon
 
 ## 流行度
 
-- **Star**: 2,166 · **Fork**: 106 · **开放 issue**: 58 · **贡献者**: 23
+- **Star**: 2,171 · **Fork**: 106 · **开放 issue**: 58 · **贡献者**: 23
 
 ## 累计统计
 
@@ -48,18 +48,27 @@ x install macmon
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 30 | 1 | 7 | 1 | 31 |
-| last60d | 2026-09-29 | 6 | 52 | 1 | 8 | 1 | 74 |
-| 90d | 2026-08-30 | 6 | 53 | 1 | 11 | 1 | 74 |
-| last180d | 2026-06-01 | 9 | 54 | 1 | 16 | 2 | 103 |
-| 360d | 2025-12-03 | 12 | 61 | 1 | 30 | 2 | 124 |
-| last720d | 2024-12-08 | 18 | 66 | 1 | 45 | 2 | 156 |
+| 30d | 2026-10-30 | 3 | 29 | 1 | 7 | 1 | 29 |
+| last60d | 2026-09-30 | 6 | 52 | 1 | 8 | 1 | 67 |
+| 90d | 2026-08-31 | 6 | 53 | 1 | 11 | 1 | 74 |
+| last180d | 2026-06-02 | 9 | 54 | 1 | 16 | 2 | 100 |
+| 360d | 2025-12-04 | 12 | 61 | 1 | 30 | 2 | 124 |
+| last720d | 2024-12-09 | 18 | 66 | 1 | 45 | 2 | 156 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [macmon-v0.12.1-aarch64-apple-darwin.tar.gz](https://github.com/vladkens/macmon/releases/download/v0.12.1/macmon-v0.12.1-aarch64-apple-darwin.tar.gz) | 981.4 KiB | `native/darwin/arm64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/macmon) 上共有 **8** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.12.1` | ✅ latest |
+| Nix unstable | `0.11.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -70,4 +79,4 @@ macmon 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:34:10Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:08:08Z._
