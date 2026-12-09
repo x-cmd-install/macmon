@@ -38,7 +38,7 @@ Total: **17,867** lines of code across **34** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,215 · **Forks**: 107 · **Open issues**: 59 · **Contributors**: 23
+- **Stars**: 2,217 · **Forks**: 107 · **Open issues**: 59 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -48,18 +48,27 @@ Total: **17,867** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 14 | 1 | 6 | 0 | 10 |
-| last60d | 2026-10-09 | 5 | 50 | 1 | 8 | 1 | 46 |
-| 90d | 2026-09-09 | 7 | 55 | 1 | 11 | 1 | 76 |
-| last180d | 2026-06-11 | 10 | 55 | 1 | 17 | 2 | 93 |
-| 360d | 2025-12-13 | 13 | 63 | 1 | 31 | 2 | 126 |
-| last720d | 2024-12-18 | 17 | 65 | 1 | 44 | 2 | 150 |
+| 30d | 2026-11-09 | 3 | 13 | 1 | 5 | 0 | 10 |
+| last60d | 2026-10-10 | 5 | 45 | 1 | 8 | 1 | 46 |
+| 90d | 2026-09-10 | 7 | 55 | 1 | 11 | 1 | 76 |
+| last180d | 2026-06-12 | 10 | 55 | 1 | 17 | 2 | 93 |
+| 360d | 2025-12-14 | 13 | 63 | 1 | 31 | 2 | 126 |
+| last720d | 2024-12-19 | 17 | 65 | 1 | 44 | 2 | 149 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [macmon-v0.12.2-aarch64-apple-darwin.tar.gz](https://github.com/vladkens/macmon/releases/download/v0.12.2/macmon-v0.12.2-aarch64-apple-darwin.tar.gz) | 981.0 KiB | `native/darwin/arm64` |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/macmon). **2** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.12.2` | ✅ latest |
+| Nix unstable | `0.11.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -70,4 +79,4 @@ Install metadata for macmon lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:21:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:02:55Z._
