@@ -14,13 +14,13 @@ x install macmon
 
 ## Code insight
 
-Total: **17,867** lines of code across **34** files in the top 5 languages.
+Total: **18,407** lines of code across **34** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,852 | 661 | 1,963 | 26 |
+| Rust | 14,964 | 666 | 1,970 | 26 |
 | Python | 1,948 | 23 | 176 | 5 |
-| Json | 787 | 0 | 0 | 1 |
+| Json | 1,215 | 0 | 0 | 1 |
 | Sh | 143 | 2 | 22 | 1 |
 | Toml | 54 | 0 | 8 | 1 |
 
@@ -32,28 +32,28 @@ Total: **17,867** lines of code across **34** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.12.2` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Latest**: `dev` (2026-11-30)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 2,230 · **Forks**: 108 · **Open issues**: 59 · **Contributors**: 23
+- **Stars**: 2,231 · **Forks**: 109 · **Open issues**: 59 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 69 · **Open PRs**: 2 · **Closed issues**: 56 · **Open issues**: 3 · **Commits**: 193
+- **Releases**: 28 · **Merged PRs**: 72 · **Open PRs**: 2 · **Closed issues**: 57 · **Open issues**: 2 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 7 | 2 | 2 | 0 | 7 |
-| last60d | 2026-10-15 | 4 | 34 | 2 | 8 | 1 | 34 |
-| 90d | 2026-09-15 | 7 | 55 | 2 | 10 | 1 | 76 |
-| last180d | 2026-06-17 | 10 | 55 | 2 | 17 | 2 | 93 |
-| 360d | 2025-12-19 | 13 | 63 | 2 | 31 | 2 | 126 |
-| last720d | 2024-12-24 | 15 | 65 | 2 | 43 | 2 | 141 |
+| 30d | 2026-11-15 | 3 | 10 | 2 | 2 | 0 | 10 |
+| last60d | 2026-10-16 | 4 | 36 | 2 | 8 | 1 | 37 |
+| 90d | 2026-09-16 | 7 | 58 | 2 | 10 | 1 | 79 |
+| last180d | 2026-06-18 | 10 | 58 | 2 | 18 | 1 | 96 |
+| 360d | 2025-12-20 | 13 | 66 | 2 | 32 | 1 | 129 |
+| last720d | 2024-12-25 | 15 | 68 | 2 | 44 | 1 | 144 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for macmon lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:56:11Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:26:30Z._
