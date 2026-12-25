@@ -14,11 +14,11 @@ x install macmon
 
 ## Code insight
 
-Total: **19,087** lines of code across **35** files in the top 5 languages.
+Total: **20,136** lines of code across **37** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 15,644 | 698 | 2,137 | 27 |
+| Rust | 16,693 | 770 | 2,297 | 29 |
 | Python | 1,948 | 23 | 176 | 5 |
 | Json | 1,215 | 0 | 0 | 1 |
 | Sh | 143 | 2 | 22 | 1 |
@@ -32,34 +32,34 @@ Total: **19,087** lines of code across **35** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `dev` (2026-12-16)
-- **Last commit**: 2026-12-19
+- **Latest**: `v0.13.0` (2026-12-25)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 2,263 · **Forks**: 110 · **Open issues**: 59 · **Contributors**: 25
+- **Stars**: 2,266 · **Forks**: 110 · **Open issues**: 59 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 76 · **Open PRs**: 2 · **Closed issues**: 57 · **Open issues**: 2 · **Commits**: 200
+- **Releases**: 30 · **Merged PRs**: 80 · **Open PRs**: 0 · **Closed issues**: 57 · **Open issues**: 2 · **Commits**: 204
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 9 | 1 | 1 | 0 | 9 |
-| last60d | 2026-10-25 | 5 | 39 | 2 | 8 | 1 | 40 |
-| 90d | 2026-09-25 | 8 | 61 | 2 | 10 | 1 | 83 |
-| last180d | 2026-06-27 | 11 | 62 | 2 | 18 | 1 | 100 |
-| 360d | 2025-12-29 | 14 | 70 | 2 | 32 | 1 | 133 |
-| last720d | 2025-01-03 | 16 | 72 | 2 | 44 | 1 | 148 |
+| 30d | 2026-11-25 | 3 | 13 | 0 | 1 | 0 | 13 |
+| last60d | 2026-10-26 | 6 | 43 | 0 | 8 | 1 | 44 |
+| 90d | 2026-09-26 | 9 | 65 | 0 | 9 | 1 | 87 |
+| last180d | 2026-06-28 | 12 | 66 | 0 | 17 | 1 | 104 |
+| 360d | 2025-12-30 | 15 | 74 | 0 | 32 | 1 | 137 |
+| last720d | 2025-01-04 | 17 | 76 | 0 | 44 | 1 | 152 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [macmon-v0.12.3-aarch64-apple-darwin.tar.gz](https://github.com/vladkens/macmon/releases/download/v0.12.3/macmon-v0.12.3-aarch64-apple-darwin.tar.gz) | 992.8 KiB | `native/darwin/arm64` |
+| [macmon-v0.13.0-aarch64-apple-darwin.tar.gz](https://github.com/vladkens/macmon/releases/download/v0.13.0/macmon-v0.13.0-aarch64-apple-darwin.tar.gz) | 1019.4 KiB | `native/darwin/arm64` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for macmon lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:52:54Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:44:04Z._
