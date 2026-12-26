@@ -38,7 +38,7 @@ Total: **20,136** lines of code across **37** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,266 · **Forks**: 110 · **Open issues**: 59 · **Contributors**: 25
+- **Stars**: 2,279 · **Forks**: 111 · **Open issues**: 59 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **20,136** lines of code across **37** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 13 | 0 | 1 | 0 | 13 |
-| last60d | 2026-10-26 | 6 | 43 | 0 | 8 | 1 | 44 |
-| 90d | 2026-09-26 | 9 | 65 | 0 | 9 | 1 | 87 |
-| last180d | 2026-06-28 | 12 | 66 | 0 | 17 | 1 | 104 |
-| 360d | 2025-12-30 | 15 | 74 | 0 | 32 | 1 | 137 |
-| last720d | 2025-01-04 | 17 | 76 | 0 | 44 | 1 | 152 |
+| 30d | 2026-11-26 | 3 | 13 | 0 | 1 | 0 | 13 |
+| last60d | 2026-10-27 | 6 | 43 | 0 | 8 | 1 | 44 |
+| 90d | 2026-09-27 | 9 | 65 | 0 | 9 | 1 | 87 |
+| last180d | 2026-06-29 | 12 | 66 | 0 | 17 | 1 | 104 |
+| 360d | 2025-12-31 | 15 | 74 | 0 | 32 | 1 | 137 |
+| last720d | 2025-01-05 | 17 | 76 | 0 | 44 | 1 | 152 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for macmon lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:44:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:42:15Z._
