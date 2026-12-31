@@ -1,16 +1,16 @@
 - repo: homebrew
   srcname: macmon
   visiblename: macmon
-  version: 0.12.3
+  version: HEAD
   origversion: null
-  status: newest
+  status: rolling
   summary: Sudoless performance monitoring for Apple Silicon processors
 - repo: homebrew
   srcname: macmon
   visiblename: macmon
-  version: HEAD
+  version: 0.13.0
   origversion: null
-  status: rolling
+  status: newest
   summary: Sudoless performance monitoring for Apple Silicon processors
 - repo: macports
   srcname: sysutils/macmon
@@ -18,7 +18,7 @@
   visiblename: macmon
   version: 0.12.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Sudoless performance monitoring CLI tool for Apple Silicon processors
   maintainers:
     - i0ntempest@macports
@@ -85,11 +85,12 @@
 - repo: nix_unstable
   srcname: macmon
   visiblename: macmon
-  version: 0.11.0
+  version: 0.12.0
   origversion: null
   status: outdated
   summary: Sudoless performance monitoring for Apple Silicon processors
   maintainers:
+    - contact@bgirardeau.me
     - brent.monning.jr@gmail.com
   licenses:
     - MIT
